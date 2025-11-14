@@ -111,7 +111,6 @@
   { employee-id: uint }
   { count: uint }
 )
-
 ;; Deductions
 (define-map deductions
   { employee-id: uint, deduction-index: uint }
