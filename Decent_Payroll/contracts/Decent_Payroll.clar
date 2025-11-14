@@ -313,7 +313,6 @@
     (ok (var-get time-counter))
   )
 )
-
 (define-public (register-company (name (string-ascii 100)))
   (let
     (
