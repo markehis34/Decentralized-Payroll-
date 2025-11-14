@@ -185,7 +185,6 @@
     total-deductions: uint
   }
 )
-
 ;; Employee performance tracking
 (define-map employee-attendance
   { employee-id: uint, period: uint }
