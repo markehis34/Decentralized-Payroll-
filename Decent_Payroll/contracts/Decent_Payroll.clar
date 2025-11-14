@@ -735,7 +735,6 @@
     (ok bonus-count)
   )
 )
-
 (define-public (pay-bonus (employee-id uint) (bonus-index uint))
   (let
     (
