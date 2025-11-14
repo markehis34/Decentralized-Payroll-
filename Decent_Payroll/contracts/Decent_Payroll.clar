@@ -576,7 +576,6 @@
     (ok payroll-id)
   )
 )
-
 (define-public (request-salary-advance (company-id uint) (amount uint) (reason (string-ascii 200)))
   (let
     (
