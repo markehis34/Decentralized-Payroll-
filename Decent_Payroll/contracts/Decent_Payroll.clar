@@ -359,7 +359,6 @@
     (ok company-id)
   )
 )
-
 (define-public (deposit-to-treasury (company-id uint) (amount uint) (purpose (string-ascii 100)))
   (let
     (
