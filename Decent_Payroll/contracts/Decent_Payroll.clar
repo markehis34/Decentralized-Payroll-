@@ -95,7 +95,6 @@
   { employee-id: uint }
   { count: uint }
 )
-
 ;; Salary advances
 (define-map salary-advances
   { employee-id: uint, advance-index: uint }
