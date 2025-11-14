@@ -778,7 +778,6 @@
     (ok true)
   )
 )
-
 (define-public (record-attendance
                 (employee-id uint)
                 (period uint)
