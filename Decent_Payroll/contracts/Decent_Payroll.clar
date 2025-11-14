@@ -175,7 +175,6 @@
   { company-id: uint }
   { count: uint }
 )
-
 ;; Payroll statistics
 (define-map company-stats
   { company-id: uint }
