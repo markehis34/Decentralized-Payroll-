@@ -70,7 +70,6 @@
   { company-id: uint, index: uint }
   { employee-id: uint }
 )
-
 ;; Payroll Records
 (define-map payroll-records
   { payroll-id: uint }
